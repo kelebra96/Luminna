@@ -1,0 +1,18 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="100" height="100">
+  <defs>
+    <linearGradient id="flameGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#C8A96A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C28840;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Círculo externo -->
+  <circle cx="50" cy="50" r="48" fill="#F6F1E9" stroke="#222222" stroke-width="2"/>
+  
+  <!-- Letra L -->
+  <text x="50" y="65" font-family="'Playfair Display', serif" font-size="56" font-weight="600" fill="#222222" text-anchor="middle">L</text>
+  
+  <!-- Chama (negativa) - forma simplificada -->
+  <path d="M 50 15 Q 45 25 45 32 Q 45 38 50 40 Q 55 38 55 32 Q 55 25 50 15 Z" fill="url(#flameGradient)" opacity="0.9"/>
+</svg>
+
